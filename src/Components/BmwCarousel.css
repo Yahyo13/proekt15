@@ -1,0 +1,117 @@
+
+html,
+body {
+  position: relative;
+  height: 100%;
+}
+
+body {
+  
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+  background: none;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: none;
+  width: 100%;
+  height: 500px;
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+
+  object-fit: cover;
+}
+
+.container3{
+  width: 80%;
+  height: 500px;
+  margin: auto;
+  margin-top: 50px;
+}
+
+
+.bannerb1{
+  background-image: url('./Bmw1.png');
+  background-size: cover;
+
+  height: 500px;
+  width: 100%;
+  
+}
+.bannerb2{
+  background-image: url('./Audi11.png');
+  background-size: cover;
+
+  height: 500px;
+  width: 100%;
+}
+.bannerb3{
+  background-image: url('https://www.mercedes-benz.com.au/content/dam/australia/passengercars/buy/digital-showroom/digital-showroom-cla-45-ed-r-plus-3840x1707.jpg/1753164345709.jpg?im=Crop,rect=(0,0,3840,1707);Resize=(2730,1214)');
+  background-size: cover;
+
+  height: 500px;
+  width: 100%;
+}
+
+.viewaudi{
+background-color: black;
+color: white;
+padding: 10px 20px;
+text-align: center; 
+border-radius: 5px;
+border: none;
+transition: 0.3s linear;
+margin-left: 60px;
+}
+
+.viewaudi:hover{
+background-color: white;
+color: black;
+cursor: pointer;
+transition: 0.3s linear;
+}
+
+.infoa{
+
+border-radius: 25px;
+text-align: start;
+width: 309px;
+height: 400px;
+opacity: 0.9;
+text-align: start;
+line-height: 50px;
+color: white;
+padding-top: 50px;
+font-size: 25px;
+margin-left: 300px;
+font-family: "Playfair Display", serif;
+font-optical-sizing: auto;
+font-weight: 400;
+font-style: normal;
+
+}
+.infoa h2{
+position: relative;
+right: 0px;  
+
+}
+
